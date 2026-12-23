@@ -1,6 +1,6 @@
 ### Hi there, I'm Sarjedul Islam 👋
 
-🎓 **CSE Student** at **Leading University** | Second Semester
+🎓 **CSE Student** at **Leading University** | 2nd Semester
 💡 Exploring **Coding**, **Problem Solving**, and **AI Tools**
 
 ---
