@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Sarjedul Islam 👋
 
-<!--
-**Sarjedul/Sarjedul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **CSE Student** | Learning by building  
+💡 Exploring **Coding**, **Problem Solving**, and **AI Tools**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌱 What I'm Working On
+- Building a strong foundation in programming and problem solving
+- Learning step by step through small practice projects
+- Exploring modern AI tools and productivity workflows
+
+#### 📫 Connect
+- GitHub: [@Sarjedul](https://github.com/Sarjedul)
